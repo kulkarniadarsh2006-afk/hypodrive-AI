@@ -1,0 +1,24 @@
+{
+  "name": "HypoDrive AI — Driver Safety & Glucose Monitoring",
+  "short_name": "HypoDrive AI",
+  "description": "Predict Early. Drive Safer. Medication-induced hypoglycaemia decision-support prototype and driver safety platform.",
+  "start_url": "/dashboard",
+  "display": "standalone",
+  "background_color": "#10243A",
+  "theme_color": "#10243A",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-maskable.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
